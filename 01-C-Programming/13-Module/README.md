@@ -4,9 +4,7 @@
 C Programming Module 13.
 
 ## Topics
-- Topic 01
-- Topic 02
-- Topic 03
+- Topic - Triangle Nested Loop
 
 ## Programs
 All source codes of this module.
